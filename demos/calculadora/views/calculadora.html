@@ -1,8 +1,9 @@
+$def with(numero_1, numero_2, resultado)
 <!DOCTYPE html>
 <html lang="es">
     <head>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta charset="ISO-8859-1">
+        <meta charset="UTF-8">
         <title>Calculadora</title>
     </head>
     <body>
@@ -11,15 +12,22 @@
 
         <form method="POST">
         <label>Número 1:</label><br>
-        <input type="number" name="numero_1" id="numero_1"><br>
+        <input type="number" name="numero_1" id="numero_1" value=$numero_1><br>
 
         <label>Número 2:</label><br>
-        <input type="number" name="numero_2" id="numero_2"><br>
+        <input type="number" name="numero_2" id="numero_2" value=$numero_2><br>
 
         <label>Resultado :</label><br>
-        <input type="number" name="resultado" id="resultado"><br>
+        <input type="number" name="resultado" id="resultado" value=$resultado><br>
 
-        <button name="suma" id="suma">Sumar</button>
+        <button name="operacion" id="operacion" value="Sumar" >Sumar</button>
+        <button name="operacion" id="operacion" value="Restar" >Restar</button>
+        <button name="operacion" id="operacion" value="Multiplicacion" >Multiplicar</button>
+        <button name="operacion" id="operacion" value="Division">Dividir</button>
+        <button name="operacion" id="operacion" value="Raiz">Raiz</button>
+        <button name="operacion" id="operacion" value="Potencia">Potencia</button>
+        <button name="operacion" id="operacion" value="Modulo">Modulo</button>
+        <button name="operacion" id="operacion" value="Limpiar">Limpiar</button>
         </form>
     </body>
 </html>
